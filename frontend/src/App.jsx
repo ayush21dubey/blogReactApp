@@ -20,6 +20,7 @@ const App = () => {
       <br />
       <label htmlFor="message">Message:</label>
       <textarea name="message" id="message"></textarea>
+      <button type='submit'>SUBMIT</button>
     </form>
     </>
   )
