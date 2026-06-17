@@ -11,6 +11,16 @@ const App = () => {
       <li>NLP</li>
       <li></li>
     </ol>
+    <form action="">
+      <label htmlFor="name">Name</label>
+      <input type="text" id="name" name="name" />
+      <br />
+      <label htmlFor="email">Email</label>
+      <input type="email" id="email" name="email" />
+      <br />
+      <label htmlFor="message">Message:</label>
+      <textarea name="message" id="message"></textarea>
+    </form>
     </>
   )
 }
